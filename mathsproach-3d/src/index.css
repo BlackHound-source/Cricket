@@ -1,0 +1,74 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    background-color: #050507;
+    color: #F4F6F8;
+    font-family: 'Inter', sans-serif;
+    scroll-behavior: auto;
+  }
+
+  ::-webkit-scrollbar {
+    width: 4px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #050507;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: rgba(198, 255, 0, 0.35);
+    border-radius: 2px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #C6FF00;
+  }
+}
+
+.font-display {
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+.font-mono-tech {
+  font-family: 'IBM Plex Mono', monospace;
+}
+
+/* Subtle film grain overlay */
+.film-grain {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.035'/%3E%3C/svg%3E");
+  pointer-events: none;
+}
+
+/* Precision HUD border */
+.hud-panel {
+  background: rgba(16, 18, 24, 0.72);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(244, 246, 248, 0.08);
+}
+
+.hud-panel-lime {
+  background: rgba(16, 18, 24, 0.78);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(198, 255, 0, 0.25);
+}
+
+/* Custom range slider */
+input[type='range'].tech-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  background: rgba(244, 246, 248, 0.12);
+  height: 3px;
+  border-radius: 2px;
+  outline: none;
+}
+
+input[type='range'].tech-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #C6FF00;
+  cursor: pointer;
+  box-shadow: 0 0 10px rgba(198, 255, 0, 0.7);
+}

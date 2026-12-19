@@ -1,0 +1,12 @@
+.git
+.venv
+**/__pycache__
+**/*.pyc
+frontend/node_modules
+frontend/dist
+data/uploads
+data/state
+
+mathsproach-3d/node_modules
+mathsproach-3d/dist
+mathsproach-3d/previews
